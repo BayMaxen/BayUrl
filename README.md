@@ -97,8 +97,8 @@ CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT); INSERT O
 
 ```bash
 # 克隆项目
-git clone https://github.com/<your-username>/Bay-Url.git
-cd Bay-Url
+git clone https://github.com/Hadrivus/BayUrl.git
+cd BayUrl
 
 # 安装依赖
 npm install
